@@ -1,0 +1,1 @@
+export { SpendenList } from './SpendenList'
