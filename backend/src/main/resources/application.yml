@@ -27,13 +27,13 @@ spring:
       path: /h2-console
 
 server:
-  port: 8082
+  port: 17077
   servlet:
     context-path: /api
 
 # JWT Configuration
 jwt:
-  secret: ${JWT_SECRET}
+  secret: ${JWT_SECRET:ZGV2c2VjcmV0a2V5Zm9ybG9jYWxkZXZvbmx5MTIzNDU2Nzg5MDEyMzQ=}
   expiration: 86400000  # 24 hours in milliseconds
   refresh-expiration: 604800000  # 7 days in milliseconds
 
